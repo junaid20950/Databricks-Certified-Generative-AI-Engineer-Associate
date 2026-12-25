@@ -11,7 +11,7 @@ token = cfg.oauth_token().access_token
 
 client = OpenAI(
     api_key=token,
-    base_url=f"{cfg.host}/serving-endpoints"
+    base_url=f"{cfg.host}/ai-gateway/mlflow/v1"
 )
 
 # Serving endpoint name supplied through app.yaml
