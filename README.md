@@ -1,2 +1,3 @@
-# Databricks-Certified-Generative-AI-Engineer-Associate
-Preparation of Databricks AI Certfication
+## Databricks Certified: GenAI Engineer Associate
+
+![course_thumbnail](./Assets/dbgenai_course_thumbnail.png)
